@@ -1,0 +1,11 @@
+{
+  "name": "saudiment",
+  "version": "0.1.0",
+  "description": "Plan a company formation in Saudi Arabia: business activity, ownership route, dated price in SAR and the steps. Your licensed law firm files with the authorities.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "saudiment": {
+      "httpUrl": "https://saudiment.com/mcp/public"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "saudiment",
+  "version": "0.1.0",
+  "description": "Plan a company formation in Saudi Arabia with Saudiment: find the business activity, walk the founder's situation, get the dated price in SAR and the formation steps.",
+  "author": {
+    "name": "Saudiment",
+    "email": "setup@saudiment.com",
+    "url": "https://saudiment.com"
+  },
+  "homepage": "https://saudiment.com",
+  "license": "MIT",
+  "keywords": [
+    "saudi-arabia",
+    "company-formation",
+    "misa",
+    "business-setup",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://saudiment.com/en/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

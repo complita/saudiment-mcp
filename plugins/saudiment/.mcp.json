@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "saudiment": {
+      "type": "http",
+      "url": "https://saudiment.com/mcp/public"
+    }
+  }
+}

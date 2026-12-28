@@ -1,0 +1,15 @@
+{
+  "name": "saudiment",
+  "description": "Saudiment: plan a company formation in Saudi Arabia from Claude Code.",
+  "owner": {
+    "name": "Saudiment",
+    "email": "setup@saudiment.com"
+  },
+  "plugins": [
+    {
+      "name": "saudiment",
+      "source": "./plugins/saudiment",
+      "description": "Plan a Saudi company formation: business activity, ownership route, dated price and steps. Your licensed law firm files with the authorities."
+    }
+  ]
+}
